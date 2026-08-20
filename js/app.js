@@ -54,7 +54,11 @@
   /* ---------- reveal on scroll ---------- */
   var io = null;
   function initReveal(){
-    var items = document.querySelectorAll('.page.is-active .reveal, .page.is-active .step');
+    /* Single-file build wraps each page in .page.is-active; the server and
+       static builds render one page per document with no wrapper. Scope to
+       the active wrapper when present, otherwise the whole document. */
+    var root = document.querySelector('.page.is-active') || document;
+    var items = root.querySelectorAll('.reveal, .step');
     if(reduce || !('IntersectionObserver' in window)){
       Array.prototype.forEach.call(items, function(el){ el.classList.add('in'); });
       return;
@@ -291,17 +295,22 @@
     });
   });
 
-  build('spot');
-  if(reduce){
-    staticState();
-  } else {
-    reset();
-    if('IntersectionObserver' in window){
-      var lio = new IntersectionObserver(function(e){
-        if(e[0].isIntersecting) run(); else clearAll();
-      }, {threshold:0.25});
-      lio.observe(document.getElementById('ladder'));
-    } else { run(); }
+  /* The ladder only exists on the homepage. On any other page this whole
+     block must stay dormant, or the null lookups above would throw and
+     kill everything after it — including initReveal. */
+  if(body){
+    build('spot');
+    if(reduce){
+      staticState();
+    } else {
+      reset();
+      if('IntersectionObserver' in window){
+        var lio = new IntersectionObserver(function(e){
+          if(e[0].isIntersecting) run(); else clearAll();
+        }, {threshold:0.25});
+        lio.observe(document.getElementById('ladder'));
+      } else { run(); }
+    }
   }
 
   /* ---------- help centre search + category jump ---------- */
