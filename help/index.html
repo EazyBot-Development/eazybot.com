@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help centre — EazyBot</title>
+<meta name="description" content="Setting up, funding, running and paying for EazyBot. Articles covering strategy, exchanges, wallet, billing, rewards and security.">
+<link rel="canonical" href="https://eazybot.com/help/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EazyBot">
+<meta property="og:title" content="Help centre — EazyBot">
+<meta property="og:description" content="Setting up, funding, running and paying for EazyBot. Articles covering strategy, exchanges, wallet, billing, rewards and security.">
+<meta property="og:url" content="https://eazybot.com/help/">
+<meta property="og:image" content="https://eazybot.com/img/mark.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Help centre — EazyBot">
+<meta name="twitter:description" content="Setting up, funding, running and paying for EazyBot. Articles covering strategy, exchanges, wallet, billing, rewards and security.">
+<meta name="twitter:image" content="https://eazybot.com/img/mark.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://eazybot.com/#organization",
+      "name": "EazyBot",
+      "legalName": "Eazy Bot Computer Systems Software Trading L.L.C",
+      "url": "https://eazybot.com/",
+      "logo": "https://eazybot.com/img/mark.png",
+      "email": "support@eazybot.com",
+      "foundingDate": "2021",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Dubai Silicon Oasis, Techno Hub 1 Building, Office 173",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "sameAs": [
+        "https://www.facebook.com/EazyBotOfc",
+        "https://twitter.com/EazybotOfc",
+        "https://www.instagram.com/eazybotofc/",
+        "https://www.youtube.com/@EazyBotOfc",
+        "https://www.linkedin.com/company/eazybotglobal/",
+        "https://t.me/eazybotupdates"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://eazybot.com/#website",
+      "url": "https://eazybot.com/",
+      "name": "EazyBot",
+      "publisher": { "@id": "https://eazybot.com/#organization" }
+    }
+  ]
+}
+</script>
+
+<link rel="icon" href="/img/mark.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/main.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What do I need before I can start?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Three things: a verified account on a supported exchange, funds in that account in a supported quote currency, and a small balance in your EazyBot Wallet to cover software service fees. You'll also create an API key linking the two. Setup usually takes under an hour, most of which is exchange verification."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I create an EazyBot account?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Registration is by referral link from an existing member. You'll enter a username, email, password, country and phone number; your sponsor is filled in automatically from the link. Enable two-factor authentication immediately after registering and save the 2FA key somewhere safe."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How long does it take to get trading?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Once your exchange account is verified and funded, connecting the API and deploying a first bot takes around ten minutes. Exchange verification itself is the slow part and varies by venue and country. Funding by debit card is usually immediate; bank transfers can be held for up to ten days by the exchange."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do I need trading experience?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. The built-in strategy is designed to be deployed as-is, and the default parameters are set for you. Experienced traders can open the full parameter panel and configure everything themselves. We'd still encourage reading how the strategy behaves in a falling market before you fund an account."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is an API connection?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "An API key is a credential your exchange issues that lets EazyBot place buy and sell orders on your behalf. It carries trade permission only. It cannot withdraw or transfer your funds, and withdrawal permission should never be enabled on a key you give to any third-party software."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What does the 45-day free trial include?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Full platform access with two live bots and one exchange connection, at a 0.5% software service fee. A number of free trades are included at the start so you can begin before funding your wallet. No card is required."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What happens when the trial ends?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Your bots stop opening new positions and you'll be prompted to choose a package. Anything already held stays in your own exchange account — EazyBot never holds your funds, so nothing is at risk in the gap. Choosing any package resumes automated trading."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is there an EazyBot mobile app?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Not yet. EazyBot runs in a web browser on desktop or mobile, and the browser experience is fully featured. The official EazyBot app is scheduled for release in the second half of 2026 . Until then there is no EazyBot app to download, so treat any app claiming to be EazyBot with suspicion."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What does the bot actually do?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It buys at the current market price when you start it. If the price rises past your target, it sells and banks the profit, then begins again. If the price falls instead, it buys more at levels set in advance. Each of those purchases lowers your average buying price, so the market needs only a small recovery for the position to close in profit."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does the bot predict the market?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No, and that is deliberate. It makes no forecast about which coins will rise. It watches what the price is doing and acts on the rules you set. When we say algorithmic intelligence, we mean rules followed consistently and without emotion — not a prediction engine."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is a session?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A session is one complete round trip: the first purchase, any further purchases made as the price falls, and the sale that takes the profit. When it closes, the bot resets and waits for the next opportunity."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is a cover order?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A cover is an extra purchase made below your current average price as the market falls. Each one has its own sell target. Covers are what turn a falling market into a chance to lower your average price, rather than just a loss on paper."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How is the average price calculated?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Your first purchase sets the starting average. As further purchases go through and sell at a profit, part of that profit is put back towards lowering the average — a smaller share from the early ones and a larger share from the later ones."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How much of my capital does the bot use at once?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Not all of it. The money you assign to a bot is split into portions and spent gradually as the market moves, starting with a small fraction. Keeping the rest in reserve is what lets the bot keep buying through a long decline."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is auto-compounding?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "With compounding switched on, the profit you make is added back into the money available for future trades instead of sitting idle. Over time your trades get larger without you putting in more. Switch it off if you would rather take the profit out as it arrives."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does EazyBot use leverage?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Everything live today is spot, where EazyBot buys and holds the actual coins in your exchange account using only your own money — nothing is borrowed and nothing can be forcibly closed. A futures product is coming, and it will use borrowed funds, so it will be kept clearly separate with its own risk warnings."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the tank, and what is “keep profit”?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "When an order reaches its target and sells, you can hold back a percentage of that profit instead of taking all of it out. That held-back amount builds a reserve we call the tank. It exists to rescue a position whose average price has drifted well above the market: rather than waiting for a recovery big enough to save it, the bot spends accumulated profit to close the gap itself. You set the percentage per cover, on the “keep profit” field."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the difference between Moving Average and Sliding Blockchain?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Both fill the tank in exactly the same way. They spend it differently. Moving Average saves the tank until it can close the entire session in net profit in one move, then resets and starts fresh. Sliding Blockchain spends it as soon as it can retire the single oldest order — the one dragging your average up most — which drops the average of what remains sharply and lets the session continue from a stronger position. Sliding Blockchain usually acts sooner, because retiring one order costs less than rescuing a whole session."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What do the Average and Independent order types mean?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It is set per cover. Average folds that order into the position’s overall average, so it closes as part of the whole. Independent keeps it as its own order with its own take-profit target, so it can sell on its own without waiting for the rest of the position."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is pullback on a cover order?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A small recovery the price must make before a cover actually fills. Without it, a cover placed on a falling market can execute while the price is still dropping. The pullback makes the bot wait for a modest bounce first, so the order fills at a better level."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which strategies are available?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Two are live on spot today. Moving Average Strategy places an initial order then a cover ladder that improves your average price as the market falls, booking profit on each order individually as price moves up. Sliding Blockchain Strategy works the same way, but sets aside part of every sale into a tank that is used to close out the worst order in the position, which pulls the average down much faster. Four more are coming: Futures Hedge , SuperTrend Hedge , Single Side SuperTrend and Pure SuperTrend — the last of which takes a single fixed-size order on each trend flip, with no averaging at all. Compare all six &rarr;"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "When is futures launching?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Futures is in final testing and will be released to members shortly. Everything on the platform today is spot trading. When futures does launch it will be included in every package at no extra cost, and it will carry its own risk warnings because it uses borrowed funds and positions can be closed out by the exchange."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What are Bitcoin Growth Bots?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Bots that trade BTC-quoted pairs rather than stablecoin pairs. Profits accrue in Bitcoin and are added to your BTC exchange balance. Service fees are still charged in USDT. They require a minimum of 0.02 BTC at market value."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can experienced traders customise the strategy?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. When it buys, how far apart the follow-up purchases sit, how large they are, when it sells, and how many rounds it runs — all of it is adjustable, and you can run more than one strategy on the same coin. The ready-made strategies exist so that beginners are not forced to make those decisions on day one."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which exchanges are supported?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Binance, Binance US, Bybit, OKX, KuCoin, Kraken and Coinbase Advanced — all for spot trading today. Your package sets how many you can connect at once, from one on Starter up to ten on Elite. Futures connections open when futures launches."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which exchanges can I use in the US or Canada?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Binance US, OKX, Kraken and Coinbase. Whether the others are available depends on your own country’s rules rather than on EazyBot — check the exchange’s country list before opening an account."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What counts as one connection?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "One API key on one exchange account. Running bots across two exchanges needs two connections, and so does running two separate accounts on the same exchange."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What permissions should my API key have?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Reading and trading only. Withdrawal permission must stay disabled — EazyBot does not need it and cannot function without it. You should also restrict the key by IP address: EazyBot lists its whitelist IP addresses in your account , and you copy those into the API key settings on your exchange when you create it. That way the key only works when the instruction comes from us."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do I need BNB in my Binance account?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Binance charges trading fees in the coin being traded unless BNB is available, which causes insufficient-coin errors and deactivates the bot. Holding BNB with the fee option enabled also earns a discount on Binance trading fees."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do I need KCS in my KuCoin account?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No, it's optional. KuCoin takes fees in USDT by default. Holding KCS with the fee option enabled earns a discount that adds up over time."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How much should I leave for exchange fees?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Around 3% of your trading amount, held in the relevant fee asset on the exchange, plus a similar buffer in your EazyBot Wallet for software service fees. Running either down to zero will stop your bots."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How many coins can I trade?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "32 coins and tokens are currently available, drawn from the larger end of the market by capitalisation. The exact list available to you depends on which exchange you've connected."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which quote currencies are supported?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "USD, USDT, USDC and BTC, though not every exchange offers all four. Binance and KuCoin carry the widest selection; Coinbase pairs are USDC-based; Kraken supports USD and USDT."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which coin should I trade?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "We don't advise on that, and we won't. EazyBot provides the tool and the algorithm — selecting which assets to trade is your decision, and nothing on this site or from our team is a recommendation to buy any particular asset. If you want a view on an individual coin, that's a question for a licensed adviser, not for us."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Are the same coins available on every exchange?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Listings differ by venue and change over time. The current list for your connected exchange is shown when you create a bot, which is always more reliable than any list published elsewhere."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How are coins chosen for the platform?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Pairs are selected from among the higher-ranked assets by market capitalisation, and reviewed as listings change. Inclusion is about liquidity and exchange support — it isn't a judgement about an asset's prospects."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the recommended minimum per bot?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It varies by exchange, because minimum order sizes do. Exchange Per bot Binance $600 KuCoin $300 Coinbase $300 Kraken $750 Bitcoin Growth Bots 0.02 BTC A few larger-priced coins on Kraken carry a higher minimum. Figures are recommendations for the strategy to have room to work, not hard platform limits."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is there a maximum?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. There's no upper limit on the capital you assign to a bot."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Where does my trading capital sit?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "In your own exchange account, at all times. EazyBot places orders against it and never takes possession of it. The only funds held on the EazyBot side are the wallet balance you deposit to cover service fees and subscriptions."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What happens if I assign more than I have?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The platform reads your available balance in real time and warns you when bots are configured to use more than the account holds. Bots that can't fill an order go inactive rather than partially executing."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why does a bot need so much to start?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Because the strategy deliberately holds most of the assigned capital in reserve to fund covers as price falls. A bot funded close to the exchange's minimum order size runs out of covers early, which is exactly when it needs them."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What packages are available?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Package Per year Fee Bots Conn. Trial Free 45d 0.5% 2 1 Starter 100 0.4% 5 1 Advanced 250 0.3% 10 2 Pro 550 0.28% 25 3 VIP 995 0.25% 50 4 VIP+ 1495 0.2% 150 7 Elite 3500 0.1% 300 10 Billed annually in USDT or USDC."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the Software Service Fee?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A percentage of the total amount sold when a trade closes — not a percentage of the profit. On a $100 closing trade at 0.4%, the fee is $0.40. It's taken from your EazyBot Wallet balance."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is anything charged when a trade opens?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Nothing is charged on opening a position, and nothing is charged on positions you're still holding. The fee applies only at the point a trade closes."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Are packages monthly or annual?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Annual, paid in advance, renewing on your anniversary date. Monthly equivalents shown on the pricing page are for comparison only."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I upgrade partway through the year?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. You pay the difference between your current package and the new one, prorated against the days remaining in your term. Bot and connection limits increase immediately and your service fee drops to the new rate."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What does it actually cost to run, all in?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Four things, not one: the annual subscription; the service fee on closing trades; a fee-token balance on your exchange where required, such as BNB on Binance; and a working balance in your EazyBot Wallet. Budget for all four before deciding which package fits."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "When does a lower service fee pay for itself?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Compare the extra annual cost against your closing volume. Moving from Starter to Advanced costs 150 more per year and saves 0.10% per closing trade, so it breaks even at roughly $150,000 of annual closing volume — and stays the cheapest option up to about $1,000,000. Above that, VIP and VIP+ have the lower total cost. The rates are all published so you can run the arithmetic against your own volume."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is the subscription refundable?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Under the Terms of Use, subscription and upgrade fees are non-refundable, and that waiver applies both during termination and after the agreement expires. This is why the 45-day free trial exists — use it to decide before committing to an annual package."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the EazyBot Wallet for?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It holds a prepaid balance used to pay software service fees as trades close, and to pay for subscriptions and upgrades. It is not where your trading capital lives — that stays on your exchange."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I deposit funds?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "From My Wallet, choose Deposit, pick a network — USDT on TRC20 or BEP20, or USDC on BSC or Solana — and enter an amount. You'll be shown an estimated processing fee and a deposit address. Important: the deposit address is single-use and expires after 24 hours. Do not send a second deposit to the same address, and do not save it for later — funds sent to an expired address may be lost."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How long does a deposit take to arrive?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Usually ten to fifteen minutes, occasionally up to 24 hours depending on network congestion. If more than 24 hours have passed, submit the pending deposit form and email support with the transaction details."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I withdraw from my wallet?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Two-factor authentication must be enabled. From My Wallet choose Withdraw, pick a network, enter the amount and a matching address, then confirm with your one-time password and 2FA code. Withdrawals are available on USDT TRC20 , USDC SOL and USDC ERC20 , and are processed within 48 to 72 hours. Match the network exactly. Sending to an address on a network other than the one you selected will result in lost funds."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What are the withdrawal limits and fees?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A processing fee of 2% plus 2 USDT applies. The minimum withdrawal is 10 USDT and the maximum is 999 USDT per request, though you can submit multiple requests consecutively."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What happens if my wallet balance runs out?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "You'll receive low-balance alerts before it does. If the balance is exhausted, service fees can't be collected and your bots will stop trading until you top it up. Keeping a few percent of your trading volume in the wallet avoids this entirely."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do I have to refer anyone to use EazyBot?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. The product works as a standalone tool and the overwhelming majority of members never participate in the rewards program — around 3.5% of customers do. Nothing about your trading depends on it."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What are the six income streams?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Subscription sales paid on signup and renewal; a fast start bonus paid after 45 days on new members; service fee rewards paid daily; a matching bonus paid monthly; global revenue pools paid monthly; and the Founders Club, also paid monthly."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How many levels do service fee rewards pay on?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Twenty. The first two levels pay automatically. Levels three to twenty require qualification, with the criteria set out in the rewards program documents and training sessions."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the matching bonus?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A monthly bonus paid as a percentage of the earnings of members in your first five levels — 3% from level one and 2% from each of levels two through five. Levels three to five require qualification."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What are the revenue pools?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Five global pools distributed monthly among members who meet each pool's qualification. They're a share of company revenue rather than a commission on any individual transaction."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Where do I find my referral link?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "In two places — under My Profile in My Account, and in the Affiliate Center, where selecting My Referral Link copies it to your clipboard."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the Founders Club?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A pool equal to 5% of global revenue from subscriptions and software service fees, distributed equally among qualified shareholders and paid monthly. Only 1,000 shares exist, and no individual can hold more than ten."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I qualify for my first share?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Three requirements together. Hold a Pro, VIP or VIP+ subscription with at least one active bot trading a minimum of $600. Acquire three direct referrals on Advanced or above, each with at least one active bot trading a minimum of $600. Then help each of those three do the same, giving a three-by-three structure."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which packages qualify?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "To earn a share yourself you must be on Pro, VIP or VIP+. Members counted within your structure qualify from Advanced upwards. The free trial and Starter do not count toward the requirement."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I earn additional shares?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Each subsequent share has its own threshold of qualifying upgrades and team volume, rising in regular steps up to the tenth and final share. Your own position counts toward the upgrade totals, which is why the first share requires thirteen rather than twelve."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the 50% rule?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A cap on how much of any requirement a single leg of your organisation can contribute. It exists so shares reflect a balanced structure rather than one large referral, and it applies to both the upgrade count and the team volume figure."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is Founders Club income guaranteed?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. It's a share of revenue, not a return on an investment. What a share pays depends on global revenue in that month, and payment requires holding the monthly qualification. No specific income is promised, and participation is not required to use the product."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is my money safe?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Your money stays in your own exchange account, under your control. EazyBot connects with permission to trade only and cannot withdraw anything. That said, safe custody is not the same as guaranteed profit — see the question on losses below."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can EazyBot withdraw my funds?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. The permission a bot needs does not include the right to withdraw, and we never ask for a key that has it. If anything claiming to be EazyBot asks for withdrawal permission or your exchange password, it is not us."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What happens if EazyBot disappears?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Your funds are unaffected, because they were never held by us. They remain in your exchange account. You would simply revoke the API key and manage the positions yourself."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I lose money?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Automation removes tiredness and emotional decisions; it does not remove market risk. Buying more as a price falls commits more of your money to a losing position, and a deep or long decline can leave a position open at a loss for some time. Only trade with money you can afford to lose."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the published track record?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "EazyBot reports over 25 million closed trades and more than $1.7 billion in trade volume since launching publicly in March 2022, with a profit attainment ratio above 99% — that is, the proportion of closed trades that closed in profit rather than at a loss. These figures are attributed to an independent audit conducted by Wealthy Choices, LLC, using data furnished by the supported exchanges. Past performance is not indicative of future results."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do I need two-factor authentication?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, and it's required to withdraw from your wallet. Save the 2FA key at the moment you set it up — recovering access without it requires an identity verification process through support."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What else should I do to stay secure?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Use a unique password and a password manager. Enable IP allow-listing on your API key if your exchange supports it. Whitelist withdrawal addresses on the exchange itself. And treat any message offering account help or asking for credentials as a phishing attempt until proven otherwise."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I log in?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Go to my.eazybot.com or use the login link at the top of this site. Enter your registered email and password, then your 2FA code if you've enabled it."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "I've forgotten my password.",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Use the forgotten password link on the login page. A reset email goes to your registered address — follow the instructions in it. Your registered email address itself cannot be changed after signup."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "I've lost access to my 2FA app.",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "If you saved your 2FA key when setting it up, re-add it to a new authenticator. If not, email support from your registered email address with your user ID and the screenshots requested by the support team, and they'll take you through verification."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I have more than one account?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. One account per person, with the exception of a separate business account. Duplicate personal accounts are not permitted."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I open an account for my children?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Minors cannot hold their own account, but you can register and manage one on their behalf as beneficiary. Some members use this as a long-term education fund."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "My bot shows a red X and is inactive.",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Open the bot and look for an error message. If there is one, screenshot it and send it to support. If there isn't, open the settings gear, set the status back to Active and save. If a balance-exceeded message appears, reduce the assigned amount or add funds."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "\"Insufficient coins for selling\" — what does this mean?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The bot tried to sell more of a coin than the exchange shows as available, usually because trading fees were deducted from the coin itself. On Binance this normally means BNB has run out. Compare the quantity in the error message against your available balance, cover the shortfall on the exchange, then reactivate the bot."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "I'm seeing an exchange error code.",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Most exchange errors are transient — rate limits, temporary lockouts or order lookups failing. Reactivating the bot and saving usually clears them. If the same error repeats, send a screenshot to support so it can be traced rather than guessed at."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "My deposit hasn't arrived.",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Allow up to 24 hours. Past that, complete the pending deposit form with the exact network, amount, transaction hash and timestamp, then email support to let them know it's been submitted. Incomplete details are the most common cause of delay."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "My error isn't listed here.",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Try reactivating the bot from its settings first. If the message persists, raise a ticket through Help in your dashboard or email support@eazybot.com with a screenshot and your bot ID."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a class="brand" href="/" aria-label="EazyBot home">
+      <span class="brand__mark"><img src="/img/mark.png" alt=""></span>
+      <img class="brand__wm" src="/img/wordmark-navy.png" alt="EazyBot">
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/about/">About</a>
+      <span class="nav__item">
+        <a href="/strategies/">Strategies</a>
+        <div class="nav__menu">
+          <div class="nav__menu__in">
+            <h6>Spot &middot; live now</h6>
+            <a href="/spot-strategies/">Moving Average Strategy<small>Improves your average price as the market falls</small></a>
+            <a href="/spot-strategies/">Sliding Blockchain Strategy<small>Sets profit aside to close out your worst order</small></a>
+            <h6>Futures &middot; coming soon</h6>
+            <a href="/futures-hedge/">Futures Hedge<small>Long and short held at the same time</small></a>
+            <a href="/supertrend-hedge/">SuperTrend Hedge<small>The trend decides which side may open</small></a>
+            <a href="/single-side-supertrend/">Single Side SuperTrend<small>Waits for a sharp move, trades the correction</small></a>
+            <a href="/pure-supertrend/">Pure SuperTrend<small>One order per trend flip, no averaging</small></a>
+            <a class="nav__menu__all" href="/strategies/">Compare all strategies &rarr;</a>
+          </div>
+        </div>
+      </span>
+      <a href="/pricing/">Pricing</a>
+      <a href="/contact/">Contact</a>
+      <a href="/help/" aria-current="page">Help</a>
+    </nav>
+    <span class="nav__spacer"></span>
+    <div class="nav__cta">
+      <a class="nav__login" href="https://my.eazybot.com/">Log in</a>
+      <a class="btn btn--primary btn--sm" href="https://my.eazybot.com/215088" target="_blank" rel="noopener">Create account</a>
+      <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span></button>
+    </div>
+  </div>
+  <div class="drawer" id="drawer">
+    <a href="/">Home</a>
+    <a href="/about/">About</a>
+    <a href="/strategies/">Strategies</a>
+    <div class="drawer__sub">
+      <a href="/spot-strategies/">Moving Average Strategy</a>
+      <a href="/spot-strategies/">Sliding Blockchain Strategy</a>
+      <a href="/futures-hedge/">Futures Hedge</a>
+      <a href="/supertrend-hedge/">SuperTrend Hedge</a>
+      <a href="/single-side-supertrend/">Single Side SuperTrend</a>
+      <a href="/pure-supertrend/">Pure SuperTrend</a>
+    </div>
+    <a href="/pricing/">Pricing</a>
+    <a href="/contact/">Contact</a>
+    <a href="/help/">Help</a>
+    <a href="https://my.eazybot.com/">Log in</a>
+    <a class="btn btn--primary btn--block" href="https://my.eazybot.com/215088" target="_blank" rel="noopener">Create account</a>
+  </div>
+</header>
+
+
+<main id="main">
+<section class="pagehead">
+    <div class="wrap">
+      <div class="eyebrow">Help centre</div>
+      <div class="pagehead__grid">
+        <div><h1>How can we help?</h1></div>
+        <div class="pagehead__body"><p class="lede">Everything about setting up, funding, running and paying for EazyBot — in one place.</p></div>
+      </div>
+      <div class="hc-search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input type="search" id="hcSearch" placeholder="Search the help centre…" aria-label="Search help articles" autocomplete="off">
+      </div>
+      <div class="hc-count" id="hcCount"></div>
+    </div>
+  </section>
+
+  <!-- CATEGORY GRID -->
+  <section class="band band--paper band--tight">
+    <div class="wrap">
+      <div class="hc-cats" id="hcCats">
+        <button class="hc-cat-card" data-go="cat-start">
+          <span class="hc-cat-card__ico"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <b>Getting started</b><span>8 articles</span>
+        </button>
+        <button class="hc-cat-card" data-go="cat-how">
+          <span class="hc-cat-card__ico"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 15l5-4 4 3 7-7"/></svg></span>
+          <b>How EazyBot works</b><span>16 articles</span>
+        </button>
+        <button class="hc-cat-card" data-go="cat-ex">
+          <span class="hc-cat-card__ico"><svg viewBox="0 0 24 24"><path d="M8 7h11M8 17h11M3.5 7h.01M3.5 17h.01M8 12h11M3.5 12h.01"/></svg></span>
+          <b>Exchanges &amp; connections</b><span>7 articles</span>
+        </button>
+        <button class="hc-cat-card" data-go="cat-coins">
+          <span class="hc-cat-card__ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M9.5 10h5M9.5 14h5"/></svg></span>
+          <b>Coins &amp; pairs</b><span>5 articles</span>
+        </button>
+        <button class="hc-cat-card" data-go="cat-fund">
+          <span class="hc-cat-card__ico"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg></span>
+          <b>Funding &amp; minimums</b><span>5 articles</span>
+        </button>
+        <button class="hc-cat-card" data-go="cat-pkg">
+          <span class="hc-cat-card__ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></span>
+          <b>Packages &amp; billing</b><span>8 articles</span>
+        </button>
+        <button class="hc-cat-card" data-go="cat-wallet">
+          <span class="hc-cat-card__ico"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 012-2h12a2 2 0 012 2v1"/><rect x="3" y="7" width="18" height="12" rx="2"/><circle cx="16.5" cy="13" r="1.2"/></svg></span>
+          <b>EazyBot Wallet</b><span>6 articles</span>
+        </button>
+        <button class="hc-cat-card" data-go="cat-rewards">
+          <span class="hc-cat-card__ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5L7 21l5-2.5L17 21l-1.5-7.5"/></svg></span>
+          <b>Rewards program</b><span>6 articles</span>
+        </button>
+        <button class="hc-cat-card" data-go="cat-fc">
+          <span class="hc-cat-card__ico"><svg viewBox="0 0 24 24"><path d="M4 18h16M6 18V9M12 18V5M18 18v-6"/></svg></span>
+          <b>Founders Club</b><span>6 articles</span>
+        </button>
+        <button class="hc-cat-card" data-go="cat-sec">
+          <span class="hc-cat-card__ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.4 8-8 9-4.6-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></span>
+          <b>Security &amp; risk</b><span>7 articles</span>
+        </button>
+        <button class="hc-cat-card" data-go="cat-acct">
+          <span class="hc-cat-card__ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-6 8-6s8 2 8 6"/></svg></span>
+          <b>Account &amp; access</b><span>5 articles</span>
+        </button>
+        <button class="hc-cat-card" data-go="cat-trouble">
+          <span class="hc-cat-card__ico"><svg viewBox="0 0 24 24"><path d="M10.3 3.9L2 18a2 2 0 001.7 3h16.6a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg></span>
+          <b>Troubleshooting</b><span>5 articles</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTICLES -->
+  <section class="band band--paper" style="padding-top:clamp(20px,3vw,34px)">
+    <div class="wrap" style="max-width:920px">
+
+      <div class="hc-empty" id="hcEmpty">
+        <h3>Nothing matched that.</h3>
+        <p>Try a shorter phrase, or email support@eazybot.com and a person will pick it up.</p>
+      </div>
+
+      <!-- ===== GETTING STARTED ===== -->
+      <div class="hc-group" id="cat-start">
+        <div class="hc-group__hd"><h3>Getting started</h3><span class="hc-group__n">8 articles</span></div>
+        <p class="hc-group__lede">What you need before your first bot goes live.</p>
+        <div class="faq">
+          <details class="hc-q"><summary>What do I need before I can start?</summary><div class="ans">Three things: a verified account on a supported exchange, funds in that account in a supported quote currency, and a small balance in your EazyBot Wallet to cover software service fees. You'll also create an API key linking the two. Setup usually takes under an hour, most of which is exchange verification.</div></details>
+          <details class="hc-q"><summary>How do I create an EazyBot account?</summary><div class="ans">Registration is by referral link from an existing member. You'll enter a username, email, password, country and phone number; your sponsor is filled in automatically from the link. Enable two-factor authentication immediately after registering and save the 2FA key somewhere safe.</div></details>
+          <details class="hc-q"><summary>How long does it take to get trading?</summary><div class="ans">Once your exchange account is verified and funded, connecting the API and deploying a first bot takes around ten minutes. Exchange verification itself is the slow part and varies by venue and country. Funding by debit card is usually immediate; bank transfers can be held for up to ten days by the exchange.</div></details>
+          <details class="hc-q"><summary>Do I need trading experience?</summary><div class="ans">No. The built-in strategy is designed to be deployed as-is, and the default parameters are set for you. Experienced traders can open the full parameter panel and configure everything themselves. We'd still encourage reading how the strategy behaves in a falling market before you fund an account.</div></details>
+          <details class="hc-q"><summary>What is an API connection?</summary><div class="ans">An API key is a credential your exchange issues that lets EazyBot place buy and sell orders on your behalf. It carries trade permission only. It cannot withdraw or transfer your funds, and withdrawal permission should never be enabled on a key you give to any third-party software.</div></details>
+          <details class="hc-q"><summary>What does the 45-day free trial include?</summary><div class="ans">Full platform access with two live bots and one exchange connection, at a 0.5% software service fee. A number of free trades are included at the start so you can begin before funding your wallet. No card is required.</div></details>
+          <details class="hc-q"><summary>What happens when the trial ends?</summary><div class="ans">Your bots stop opening new positions and you'll be prompted to choose a package. Anything already held stays in your own exchange account — EazyBot never holds your funds, so nothing is at risk in the gap. Choosing any package resumes automated trading.</div></details>
+          <details class="hc-q"><summary>Is there an EazyBot mobile app?</summary><div class="ans">Not yet. EazyBot runs in a web browser on desktop or mobile, and the browser experience is fully featured. The <b>official EazyBot app is scheduled for release in the second half of 2026</b>. Until then there is no EazyBot app to download, so treat any app claiming to be EazyBot with suspicion.</div></details>
+        </div>
+      </div>
+
+      <!-- ===== HOW IT WORKS ===== -->
+      <div class="hc-group" id="cat-how">
+        <div class="hc-group__hd"><h3>How EazyBot works</h3><span class="hc-group__n">16 articles</span></div>
+        <p class="hc-group__lede">The strategy, in plain terms.</p>
+        <div class="faq">
+          <details class="hc-q"><summary>What does the bot actually do?</summary><div class="ans">It buys at the current market price when you start it. If the price rises past your target, it sells and banks the profit, then begins again. If the price falls instead, it buys more at levels set in advance. Each of those purchases lowers your average buying price, so the market needs only a small recovery for the position to close in profit.</div></details>
+          <details class="hc-q"><summary>Does the bot predict the market?</summary><div class="ans">No, and that is deliberate. It makes no forecast about which coins will rise. It watches what the price is doing and acts on the rules you set. When we say algorithmic intelligence, we mean rules followed consistently and without emotion &mdash; not a prediction engine.</div></details>
+          <details class="hc-q"><summary>What is a session?</summary><div class="ans">A session is one complete round trip: the first purchase, any further purchases made as the price falls, and the sale that takes the profit. When it closes, the bot resets and waits for the next opportunity.</div></details>
+          <details class="hc-q"><summary>What is a cover order?</summary><div class="ans">A cover is an extra purchase made below your current average price as the market falls. Each one has its own sell target. Covers are what turn a falling market into a chance to lower your average price, rather than just a loss on paper.</div></details>
+          <details class="hc-q"><summary>How is the average price calculated?</summary><div class="ans">Your first purchase sets the starting average. As further purchases go through and sell at a profit, part of that profit is put back towards lowering the average &mdash; a smaller share from the early ones and a larger share from the later ones.</div></details>
+          <details class="hc-q"><summary>How much of my capital does the bot use at once?</summary><div class="ans">Not all of it. The money you assign to a bot is split into portions and spent gradually as the market moves, starting with a small fraction. Keeping the rest in reserve is what lets the bot keep buying through a long decline.</div></details>
+          <details class="hc-q"><summary>What is auto-compounding?</summary><div class="ans">With compounding switched on, the profit you make is added back into the money available for future trades instead of sitting idle. Over time your trades get larger without you putting in more. Switch it off if you would rather take the profit out as it arrives.</div></details>
+          <details class="hc-q"><summary>Does EazyBot use leverage?</summary><div class="ans">No. Everything live today is spot, where EazyBot buys and holds the actual coins in your exchange account using only your own money &mdash; nothing is borrowed and nothing can be forcibly closed. A futures product is coming, and it will use borrowed funds, so it will be kept clearly separate with its own risk warnings.</div></details>
+          <details class="hc-q"><summary>What is the tank, and what is &ldquo;keep profit&rdquo;?</summary><div class="ans">When an order reaches its target and sells, you can hold back a percentage of that profit instead of taking all of it out. That held-back amount builds a reserve we call the tank. It exists to rescue a position whose average price has drifted well above the market: rather than waiting for a recovery big enough to save it, the bot spends accumulated profit to close the gap itself. You set the percentage per cover, on the &ldquo;keep profit&rdquo; field.</div></details>
+          <details class="hc-q"><summary>What is the difference between Moving Average and Sliding Blockchain?</summary><div class="ans">Both fill the tank in exactly the same way. They spend it differently. <b>Moving Average</b> saves the tank until it can close the entire session in net profit in one move, then resets and starts fresh. <b>Sliding Blockchain</b> spends it as soon as it can retire the single oldest order &mdash; the one dragging your average up most &mdash; which drops the average of what remains sharply and lets the session continue from a stronger position. Sliding Blockchain usually acts sooner, because retiring one order costs less than rescuing a whole session.</div></details>
+          <details class="hc-q"><summary>What do the Average and Independent order types mean?</summary><div class="ans">It is set per cover. <b>Average</b> folds that order into the position&rsquo;s overall average, so it closes as part of the whole. <b>Independent</b> keeps it as its own order with its own take-profit target, so it can sell on its own without waiting for the rest of the position.</div></details>
+          <details class="hc-q"><summary>What is pullback on a cover order?</summary><div class="ans">A small recovery the price must make before a cover actually fills. Without it, a cover placed on a falling market can execute while the price is still dropping. The pullback makes the bot wait for a modest bounce first, so the order fills at a better level.</div></details>
+          <details class="hc-q"><summary>Which strategies are available?</summary><div class="ans">Two are live on spot today. <b>Moving Average Strategy</b> places an initial order then a cover ladder that improves your average price as the market falls, booking profit on each order individually as price moves up. <b>Sliding Blockchain Strategy</b> works the same way, but sets aside part of every sale into a tank that is used to close out the worst order in the position, which pulls the average down much faster. Four more are coming: <b>Futures Hedge</b>, <b>SuperTrend Hedge</b>, <b>Single Side SuperTrend</b> and <b>Pure SuperTrend</b> &mdash; the last of which takes a single fixed-size order on each trend flip, with no averaging at all. <a href="/strategies/" style="color:var(--cyan-ink);font-weight:600">Compare all six &rarr;</a></div></details>
+          <details class="hc-q"><summary>When is futures launching?</summary><div class="ans">Futures is in final testing and will be released to members shortly. Everything on the platform today is spot trading. When futures does launch it will be included in every package at no extra cost, and it will carry its own risk warnings because it uses borrowed funds and positions can be closed out by the exchange.</div></details>
+          <details class="hc-q"><summary>What are Bitcoin Growth Bots?</summary><div class="ans">Bots that trade BTC-quoted pairs rather than stablecoin pairs. Profits accrue in Bitcoin and are added to your BTC exchange balance. Service fees are still charged in USDT. They require a minimum of 0.02 BTC at market value.</div></details>
+          <details class="hc-q"><summary>Can experienced traders customise the strategy?</summary><div class="ans">Yes. When it buys, how far apart the follow-up purchases sit, how large they are, when it sells, and how many rounds it runs &mdash; all of it is adjustable, and you can run more than one strategy on the same coin. The ready-made strategies exist so that beginners are not forced to make those decisions on day one.</div></details>
+        </div>
+      </div>
+
+      <!-- ===== EXCHANGES ===== -->
+      <div class="hc-group" id="cat-ex">
+        <div class="hc-group__hd"><h3>Exchanges &amp; connections</h3><span class="hc-group__n">7 articles</span></div>
+        <p class="hc-group__lede">Where your funds live and how EazyBot reaches them.</p>
+        <div class="faq">
+          <details class="hc-q"><summary>Which exchanges are supported?</summary><div class="ans">Binance, Binance US, Bybit, OKX, KuCoin, Kraken and Coinbase Advanced &mdash; all for spot trading today. Your package sets how many you can connect at once, from one on Starter up to ten on Elite. Futures connections open when futures launches.</div></details>
+          <details class="hc-q"><summary>Which exchanges can I use in the US or Canada?</summary><div class="ans">Binance US, OKX, Kraken and Coinbase. Whether the others are available depends on your own country&rsquo;s rules rather than on EazyBot &mdash; check the exchange&rsquo;s country list before opening an account.</div></details>
+          <details class="hc-q"><summary>What counts as one connection?</summary><div class="ans">One API key on one exchange account. Running bots across two exchanges needs two connections, and so does running two separate accounts on the same exchange.</div></details>
+          <details class="hc-q"><summary>What permissions should my API key have?</summary><div class="ans">Reading and trading only. Withdrawal permission must stay disabled &mdash; EazyBot does not need it and cannot function without it. You should also restrict the key by IP address: <b>EazyBot lists its whitelist IP addresses in your account</b>, and you copy those into the API key settings on your exchange when you create it. That way the key only works when the instruction comes from us.</div></details>
+          <details class="hc-q"><summary>Do I need BNB in my Binance account?</summary><div class="ans">Yes. Binance charges trading fees in the coin being traded unless BNB is available, which causes insufficient-coin errors and deactivates the bot. Holding BNB with the fee option enabled also earns a discount on Binance trading fees.</div></details>
+          <details class="hc-q"><summary>Do I need KCS in my KuCoin account?</summary><div class="ans">No, it's optional. KuCoin takes fees in USDT by default. Holding KCS with the fee option enabled earns a discount that adds up over time.</div></details>
+          <details class="hc-q"><summary>How much should I leave for exchange fees?</summary><div class="ans">Around 3% of your trading amount, held in the relevant fee asset on the exchange, plus a similar buffer in your EazyBot Wallet for software service fees. Running either down to zero will stop your bots.</div></details>
+        </div>
+      </div>
+
+      <!-- ===== COINS ===== -->
+      <div class="hc-group" id="cat-coins">
+        <div class="hc-group__hd"><h3>Coins &amp; pairs</h3><span class="hc-group__n">5 articles</span></div>
+        <p class="hc-group__lede">What's available to trade, and what we will and won't tell you about it.</p>
+        <div class="faq">
+          <details class="hc-q"><summary>How many coins can I trade?</summary><div class="ans">32 coins and tokens are currently available, drawn from the larger end of the market by capitalisation. The exact list available to you depends on which exchange you've connected.</div></details>
+          <details class="hc-q"><summary>Which quote currencies are supported?</summary><div class="ans">USD, USDT, USDC and BTC, though not every exchange offers all four. Binance and KuCoin carry the widest selection; Coinbase pairs are USDC-based; Kraken supports USD and USDT.</div></details>
+          <details class="hc-q"><summary>Which coin should I trade?</summary><div class="ans">We don't advise on that, and we won't. EazyBot provides the tool and the algorithm — selecting which assets to trade is your decision, and nothing on this site or from our team is a recommendation to buy any particular asset. If you want a view on an individual coin, that's a question for a licensed adviser, not for us.</div></details>
+          <details class="hc-q"><summary>Are the same coins available on every exchange?</summary><div class="ans">No. Listings differ by venue and change over time. The current list for your connected exchange is shown when you create a bot, which is always more reliable than any list published elsewhere.</div></details>
+          <details class="hc-q"><summary>How are coins chosen for the platform?</summary><div class="ans">Pairs are selected from among the higher-ranked assets by market capitalisation, and reviewed as listings change. Inclusion is about liquidity and exchange support — it isn't a judgement about an asset's prospects.</div></details>
+        </div>
+      </div>
+
+      <!-- ===== FUNDING ===== -->
+      <div class="hc-group" id="cat-fund">
+        <div class="hc-group__hd"><h3>Funding &amp; minimums</h3><span class="hc-group__n">5 articles</span></div>
+        <p class="hc-group__lede">How much you need on the exchange before a bot runs properly.</p>
+        <div class="faq">
+          <details class="hc-q"><summary>What is the recommended minimum per bot?</summary><div class="ans">It varies by exchange, because minimum order sizes do.
+            <table class="hc-table"><thead><tr><th>Exchange</th><th>Per bot</th></tr></thead><tbody>
+              <tr><td>Binance</td><td>$600</td></tr>
+              <tr><td>KuCoin</td><td>$300</td></tr>
+              <tr><td>Coinbase</td><td>$300</td></tr>
+              <tr><td>Kraken</td><td>$750</td></tr>
+              <tr><td>Bitcoin Growth Bots</td><td>0.02 BTC</td></tr>
+            </tbody></table>
+            A few larger-priced coins on Kraken carry a higher minimum. Figures are recommendations for the strategy to have room to work, not hard platform limits.</div></details>
+          <details class="hc-q"><summary>Is there a maximum?</summary><div class="ans">No. There's no upper limit on the capital you assign to a bot.</div></details>
+          <details class="hc-q"><summary>Where does my trading capital sit?</summary><div class="ans">In your own exchange account, at all times. EazyBot places orders against it and never takes possession of it. The only funds held on the EazyBot side are the wallet balance you deposit to cover service fees and subscriptions.</div></details>
+          <details class="hc-q"><summary>What happens if I assign more than I have?</summary><div class="ans">The platform reads your available balance in real time and warns you when bots are configured to use more than the account holds. Bots that can't fill an order go inactive rather than partially executing.</div></details>
+          <details class="hc-q"><summary>Why does a bot need so much to start?</summary><div class="ans">Because the strategy deliberately holds most of the assigned capital in reserve to fund covers as price falls. A bot funded close to the exchange's minimum order size runs out of covers early, which is exactly when it needs them.</div></details>
+        </div>
+      </div>
+
+      <!-- ===== PACKAGES ===== -->
+      <div class="hc-group" id="cat-pkg">
+        <div class="hc-group__hd"><h3>Packages &amp; billing</h3><span class="hc-group__n">8 articles</span></div>
+        <p class="hc-group__lede">What you pay, when, and what it buys.</p>
+        <div class="faq">
+          <details class="hc-q"><summary>What packages are available?</summary><div class="ans">
+            <table class="hc-table"><thead><tr><th>Package</th><th>Per year</th><th>Fee</th><th>Bots</th><th>Conn.</th></tr></thead><tbody>
+              <tr><td>Trial</td><td>Free 45d</td><td>0.5%</td><td>2</td><td>1</td></tr>
+              <tr><td>Starter</td><td>100</td><td>0.4%</td><td>5</td><td>1</td></tr>
+              <tr><td>Advanced</td><td>250</td><td>0.3%</td><td>10</td><td>2</td></tr>
+              <tr><td>Pro</td><td>550</td><td>0.28%</td><td>25</td><td>3</td></tr>
+              <tr><td>VIP</td><td>995</td><td>0.25%</td><td>50</td><td>4</td></tr>
+              <tr><td>VIP+</td><td>1495</td><td>0.2%</td><td>150</td><td>7</td></tr>
+              <tr><td>Elite</td><td>3500</td><td>0.1%</td><td>300</td><td>10</td></tr>
+            </tbody></table>
+            Billed annually in USDT or USDC.</div></details>
+          <details class="hc-q"><summary>What is the Software Service Fee?</summary><div class="ans">A percentage of the total amount sold when a trade closes — not a percentage of the profit. On a $100 closing trade at 0.4%, the fee is $0.40. It's taken from your EazyBot Wallet balance.</div></details>
+          <details class="hc-q"><summary>Is anything charged when a trade opens?</summary><div class="ans">No. Nothing is charged on opening a position, and nothing is charged on positions you're still holding. The fee applies only at the point a trade closes.</div></details>
+          <details class="hc-q"><summary>Are packages monthly or annual?</summary><div class="ans">Annual, paid in advance, renewing on your anniversary date. Monthly equivalents shown on the pricing page are for comparison only.</div></details>
+          <details class="hc-q"><summary>Can I upgrade partway through the year?</summary><div class="ans">Yes. You pay the difference between your current package and the new one, prorated against the days remaining in your term. Bot and connection limits increase immediately and your service fee drops to the new rate.</div></details>
+          <details class="hc-q"><summary>What does it actually cost to run, all in?</summary><div class="ans">Four things, not one: the annual subscription; the service fee on closing trades; a fee-token balance on your exchange where required, such as BNB on Binance; and a working balance in your EazyBot Wallet. Budget for all four before deciding which package fits.</div></details>
+          <details class="hc-q"><summary>When does a lower service fee pay for itself?</summary><div class="ans">Compare the extra annual cost against your closing volume. Moving from Starter to Advanced costs 150 more per year and saves 0.10% per closing trade, so it breaks even at roughly $150,000 of annual closing volume — and stays the cheapest option up to about $1,000,000. Above that, VIP and VIP+ have the lower total cost. The rates are all published so you can run the arithmetic against your own volume.</div></details>
+          <details class="hc-q"><summary>Is the subscription refundable?</summary><div class="ans">No. Under the Terms of Use, subscription and upgrade fees are non-refundable, and that waiver applies both during termination and after the agreement expires. This is why the 45-day free trial exists — use it to decide before committing to an annual package.</div></details>
+        </div>
+      </div>
+
+      <!-- ===== WALLET ===== -->
+      <div class="hc-group" id="cat-wallet">
+        <div class="hc-group__hd"><h3>EazyBot Wallet</h3><span class="hc-group__n">6 articles</span></div>
+        <p class="hc-group__lede">Deposits, withdrawals and keeping your fee balance topped up.</p>
+        <div class="faq">
+          <details class="hc-q"><summary>What is the EazyBot Wallet for?</summary><div class="ans">It holds a prepaid balance used to pay software service fees as trades close, and to pay for subscriptions and upgrades. It is not where your trading capital lives — that stays on your exchange.</div></details>
+          <details class="hc-q"><summary>How do I deposit funds?</summary><div class="ans">From My Wallet, choose Deposit, pick a network — USDT on TRC20 or BEP20, or USDC on BSC or Solana — and enter an amount. You'll be shown an estimated processing fee and a deposit address.
+            <div class="hc-note"><b>Important:</b> the deposit address is single-use and expires after 24 hours. Do not send a second deposit to the same address, and do not save it for later — funds sent to an expired address may be lost.</div></div></details>
+          <details class="hc-q"><summary>How long does a deposit take to arrive?</summary><div class="ans">Usually ten to fifteen minutes, occasionally up to 24 hours depending on network congestion. If more than 24 hours have passed, submit the pending deposit form and email support with the transaction details.</div></details>
+          <details class="hc-q"><summary>How do I withdraw from my wallet?</summary><div class="ans">Two-factor authentication must be enabled. From My Wallet choose Withdraw, pick a network, enter the amount and a matching address, then confirm with your one-time password and 2FA code. Withdrawals are available on <b>USDT TRC20</b>, <b>USDC SOL</b> and <b>USDC ERC20</b>, and are processed within 48 to 72 hours.
+            <div class="hc-note"><b>Match the network exactly.</b> Sending to an address on a network other than the one you selected will result in lost funds.</div></div></details>
+          <details class="hc-q"><summary>What are the withdrawal limits and fees?</summary><div class="ans">A processing fee of 2% plus 2 USDT applies. The minimum withdrawal is 10 USDT and the maximum is 999 USDT per request, though you can submit multiple requests consecutively.</div></details>
+          <details class="hc-q"><summary>What happens if my wallet balance runs out?</summary><div class="ans">You'll receive low-balance alerts before it does. If the balance is exhausted, service fees can't be collected and your bots will stop trading until you top it up. Keeping a few percent of your trading volume in the wallet avoids this entirely.</div></details>
+        </div>
+      </div>
+
+      <!-- ===== REWARDS ===== -->
+      <div class="hc-group" id="cat-rewards">
+        <div class="hc-group__hd"><h3>Rewards program</h3><span class="hc-group__n">6 articles</span></div>
+        <p class="hc-group__lede">Entirely optional — most members never use it.</p>
+        <div class="faq">
+          <details class="hc-q"><summary>Do I have to refer anyone to use EazyBot?</summary><div class="ans">No. The product works as a standalone tool and the overwhelming majority of members never participate in the rewards program — around 3.5% of customers do. Nothing about your trading depends on it.</div></details>
+          <details class="hc-q"><summary>What are the six income streams?</summary><div class="ans">Subscription sales paid on signup and renewal; a fast start bonus paid after 45 days on new members; service fee rewards paid daily; a matching bonus paid monthly; global revenue pools paid monthly; and the Founders Club, also paid monthly.</div></details>
+          <details class="hc-q"><summary>How many levels do service fee rewards pay on?</summary><div class="ans">Twenty. The first two levels pay automatically. Levels three to twenty require qualification, with the criteria set out in the rewards program documents and training sessions.</div></details>
+          <details class="hc-q"><summary>What is the matching bonus?</summary><div class="ans">A monthly bonus paid as a percentage of the earnings of members in your first five levels — 3% from level one and 2% from each of levels two through five. Levels three to five require qualification.</div></details>
+          <details class="hc-q"><summary>What are the revenue pools?</summary><div class="ans">Five global pools distributed monthly among members who meet each pool's qualification. They're a share of company revenue rather than a commission on any individual transaction.</div></details>
+          <details class="hc-q"><summary>Where do I find my referral link?</summary><div class="ans">In two places — under My Profile in My Account, and in the Affiliate Center, where selecting My Referral Link copies it to your clipboard.</div></details>
+        </div>
+      </div>
+
+      <!-- ===== FOUNDERS CLUB ===== -->
+      <div class="hc-group" id="cat-fc">
+        <div class="hc-group__hd"><h3>Founders Club</h3><span class="hc-group__n">6 articles</span></div>
+        <p class="hc-group__lede">A limited revenue share, with real qualification requirements.</p>
+        <div class="faq">
+          <details class="hc-q"><summary>What is the Founders Club?</summary><div class="ans">A pool equal to 5% of global revenue from subscriptions and software service fees, distributed equally among qualified shareholders and paid monthly. Only 1,000 shares exist, and no individual can hold more than ten.</div></details>
+          <details class="hc-q"><summary>How do I qualify for my first share?</summary><div class="ans">Three requirements together. Hold a Pro, VIP or VIP+ subscription with at least one active bot trading a minimum of $600. Acquire three direct referrals on Advanced or above, each with at least one active bot trading a minimum of $600. Then help each of those three do the same, giving a three-by-three structure.</div></details>
+          <details class="hc-q"><summary>Which packages qualify?</summary><div class="ans">To earn a share yourself you must be on Pro, VIP or VIP+. Members counted within your structure qualify from Advanced upwards. The free trial and Starter do not count toward the requirement.</div></details>
+          <details class="hc-q"><summary>How do I earn additional shares?</summary><div class="ans">Each subsequent share has its own threshold of qualifying upgrades and team volume, rising in regular steps up to the tenth and final share. Your own position counts toward the upgrade totals, which is why the first share requires thirteen rather than twelve.</div></details>
+          <details class="hc-q"><summary>What is the 50% rule?</summary><div class="ans">A cap on how much of any requirement a single leg of your organisation can contribute. It exists so shares reflect a balanced structure rather than one large referral, and it applies to both the upgrade count and the team volume figure.</div></details>
+          <details class="hc-q"><summary>Is Founders Club income guaranteed?</summary><div class="ans">No. It's a share of revenue, not a return on an investment. What a share pays depends on global revenue in that month, and payment requires holding the monthly qualification. No specific income is promised, and participation is not required to use the product.</div></details>
+        </div>
+      </div>
+
+      <!-- ===== SECURITY ===== -->
+      <div class="hc-group" id="cat-sec">
+        <div class="hc-group__hd"><h3>Security &amp; risk</h3><span class="hc-group__n">7 articles</span></div>
+        <p class="hc-group__lede">Where your money sits, and what can go wrong.</p>
+        <div class="faq">
+          <details class="hc-q"><summary>Is my money safe?</summary><div class="ans">Your money stays in your own exchange account, under your control. EazyBot connects with permission to trade only and cannot withdraw anything. That said, safe custody is not the same as guaranteed profit &mdash; see the question on losses below.</div></details>
+          <details class="hc-q"><summary>Can EazyBot withdraw my funds?</summary><div class="ans">No. The permission a bot needs does not include the right to withdraw, and we never ask for a key that has it. If anything claiming to be EazyBot asks for withdrawal permission or your exchange password, it is not us.</div></details>
+          <details class="hc-q"><summary>What happens if EazyBot disappears?</summary><div class="ans">Your funds are unaffected, because they were never held by us. They remain in your exchange account. You would simply revoke the API key and manage the positions yourself.</div></details>
+          <details class="hc-q"><summary>Can I lose money?</summary><div class="ans">Yes. Automation removes tiredness and emotional decisions; it does not remove market risk. Buying more as a price falls commits more of your money to a losing position, and a deep or long decline can leave a position open at a loss for some time. Only trade with money you can afford to lose.</div></details>
+          <details class="hc-q"><summary>What is the published track record?</summary><div class="ans">EazyBot reports over 25 million closed trades and more than $1.7 billion in trade volume since launching publicly in March 2022, with a profit attainment ratio above 99% — that is, the proportion of closed trades that closed in profit rather than at a loss. These figures are attributed to an independent audit conducted by Wealthy Choices, LLC, using data furnished by the supported exchanges. Past performance is not indicative of future results.</div></details>
+          <details class="hc-q"><summary>Do I need two-factor authentication?</summary><div class="ans">Yes, and it's required to withdraw from your wallet. Save the 2FA key at the moment you set it up — recovering access without it requires an identity verification process through support.</div></details>
+          <details class="hc-q"><summary>What else should I do to stay secure?</summary><div class="ans">Use a unique password and a password manager. Enable IP allow-listing on your API key if your exchange supports it. Whitelist withdrawal addresses on the exchange itself. And treat any message offering account help or asking for credentials as a phishing attempt until proven otherwise.</div></details>
+        </div>
+      </div>
+
+      <!-- ===== ACCOUNT ===== -->
+      <div class="hc-group" id="cat-acct">
+        <div class="hc-group__hd"><h3>Account &amp; access</h3><span class="hc-group__n">5 articles</span></div>
+        <p class="hc-group__lede">Logging in, profiles and account rules.</p>
+        <div class="faq">
+          <details class="hc-q"><summary>How do I log in?</summary><div class="ans">Go to my.eazybot.com or use the login link at the top of this site. Enter your registered email and password, then your 2FA code if you've enabled it.</div></details>
+          <details class="hc-q"><summary>I've forgotten my password.</summary><div class="ans">Use the forgotten password link on the login page. A reset email goes to your registered address — follow the instructions in it. Your registered email address itself cannot be changed after signup.</div></details>
+          <details class="hc-q"><summary>I've lost access to my 2FA app.</summary><div class="ans">If you saved your 2FA key when setting it up, re-add it to a new authenticator. If not, email support from your registered email address with your user ID and the screenshots requested by the support team, and they'll take you through verification.</div></details>
+          <details class="hc-q"><summary>Can I have more than one account?</summary><div class="ans">No. One account per person, with the exception of a separate business account. Duplicate personal accounts are not permitted.</div></details>
+          <details class="hc-q"><summary>Can I open an account for my children?</summary><div class="ans">Minors cannot hold their own account, but you can register and manage one on their behalf as beneficiary. Some members use this as a long-term education fund.</div></details>
+        </div>
+      </div>
+
+      <!-- ===== TROUBLESHOOTING ===== -->
+      <div class="hc-group" id="cat-trouble">
+        <div class="hc-group__hd"><h3>Troubleshooting</h3><span class="hc-group__n">5 articles</span></div>
+        <p class="hc-group__lede">Common errors and what they usually mean.</p>
+        <div class="faq">
+          <details class="hc-q"><summary>My bot shows a red X and is inactive.</summary><div class="ans">Open the bot and look for an error message. If there is one, screenshot it and send it to support. If there isn't, open the settings gear, set the status back to Active and save. If a balance-exceeded message appears, reduce the assigned amount or add funds.</div></details>
+          <details class="hc-q"><summary>"Insufficient coins for selling" — what does this mean?</summary><div class="ans">The bot tried to sell more of a coin than the exchange shows as available, usually because trading fees were deducted from the coin itself. On Binance this normally means BNB has run out. Compare the quantity in the error message against your available balance, cover the shortfall on the exchange, then reactivate the bot.</div></details>
+          <details class="hc-q"><summary>I'm seeing an exchange error code.</summary><div class="ans">Most exchange errors are transient — rate limits, temporary lockouts or order lookups failing. Reactivating the bot and saving usually clears them. If the same error repeats, send a screenshot to support so it can be traced rather than guessed at.</div></details>
+          <details class="hc-q"><summary>My deposit hasn't arrived.</summary><div class="ans">Allow up to 24 hours. Past that, complete the pending deposit form with the exact network, amount, transaction hash and timestamp, then email support to let them know it's been submitted. Incomplete details are the most common cause of delay.</div></details>
+          <details class="hc-q"><summary>My error isn't listed here.</summary><div class="ans">Try reactivating the bot from its settings first. If the message persists, raise a ticket through Help in your dashboard or email support@eazybot.com with a screenshot and your bot ID.</div></details>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- STILL NEED HELP -->
+  <section class="band band--white band--tight">
+    <div class="wrap" style="max-width:920px">
+      <div class="sec-head reveal" style="margin-bottom:24px">
+        <div class="eyebrow">Still stuck</div>
+        <h2>Talk to a person.</h2>
+      </div>
+      <div class="hc-contact reveal">
+        <a href="mailto:support@eazybot.com">
+          <b>Email support</b>
+          <p>support@eazybot.com — answered within 24 hours, and the right route for anything account-specific.</p>
+        </a>
+        <a href="https://t.me/eazybotupdates" target="_blank" rel="noopener">
+          <b>Telegram community ↗</b>
+          <p>Product updates and an active member community for configuration questions.</p>
+        </a>
+        <a href="https://go.crisp.chat/chat/embed/?website_id=0b2f87c2-3547-4b1e-aa46-8154a2204b3b" target="_blank" rel="noopener">
+          <b>Live chat &#8599;</b>
+          <p>Talk to the support team directly, for anything account-specific that needs a quick answer.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+<!-- ============================================================
+     PAGE: FUTURES HEDGE
+     ============================================================ -->
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <a class="brand brand--lg" href="/" aria-label="EazyBot home">
+          <span class="brand__mark"><img src="/img/mark.png" alt=""></span>
+          <img class="brand__wm" src="/img/wordmark-white.png" alt="EazyBot">
+        </a>
+        <p class="tagline"><span>Crypto.</span><span>Made.</span><span>Eazy.</span></p>
+        <p class="foot__mission">Making the move into crypto easier &mdash; by giving everyone the same automation the professionals already had.</p>
+        <div class="social">
+          <a href="https://www.facebook.com/EazyBotOfc" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3h-3.1V8c0-.9.2-1.5 1.5-1.5H16.7V3.9C16.4 3.9 15.4 3.8 14.3 3.8c-2.4 0-4 1.5-4 4.2V10H7.6v3h2.7v8z"/></svg></a>
+          <a href="https://www.youtube.com/@EazyBotOfc" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M21.6 7.2s-.2-1.4-.8-2c-.7-.8-1.5-.8-1.9-.8C16.1 4.2 12 4.2 12 4.2s-4.1 0-6.9.2c-.4 0-1.2 0-1.9.8-.6.6-.8 2-.8 2S2.2 8.8 2.2 10.5v1.6c0 1.6.2 3.3.2 3.3s.2 1.4.8 2c.7.8 1.7.7 2.1.8 1.6.1 6.7.2 6.7.2s4.1 0 6.9-.2c.4-.1 1.2-.1 1.9-.8.6-.6.8-2 .8-2s.2-1.6.2-3.3v-1.6c0-1.7-.2-3.3-.2-3.3zM10.1 14V8.9l5.3 2.6z"/></svg></a>
+          <a href="https://www.instagram.com/eazybotofc/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 4.3c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.3 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.6-1.3 3.8-3.9 3.9-1 0-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.3-3.9-3.9 0-1-.1-1.3-.1-3.8s0-2.8.1-3.8c.1-2.6 1.3-3.8 3.9-3.9 1-.1 1.3-.1 3.8-.1zM12 2.6c-2.6 0-2.9 0-3.9.1-3.5.1-5.4 2-5.5 5.5-.1 1-.1 1.3-.1 3.9s0 2.9.1 3.9c.1 3.5 2 5.4 5.5 5.5 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c3.5-.1 5.4-2 5.5-5.5.1-1 .1-1.3.1-3.9s0-2.9-.1-3.9c-.1-3.5-2-5.4-5.5-5.5-1-.1-1.3-.1-3.9-.1zm0 4.6a4.9 4.9 0 100 9.8 4.9 4.9 0 000-9.8zm0 8a3.1 3.1 0 110-6.2 3.1 3.1 0 010 6.2zm5-8.2a1.1 1.1 0 11-2.3 0 1.1 1.1 0 012.3 0z"/></svg></a>
+          <a href="https://t.me/eazybotupdates" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24"><path d="M21.9 4.9l-3 14.2c-.2 1-.8 1.3-1.7.8l-4.6-3.4-2.2 2.1c-.2.3-.5.5-1 .5l.3-4.6L18.1 7c.4-.3-.1-.5-.6-.2L7.2 13.2 2.7 11.8c-1-.3-1-1 .2-1.4l17.6-6.8c.8-.3 1.5.2 1.4 1.3z"/></svg></a>
+          <a href="https://www.linkedin.com/company/eazybotglobal/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M6.94 5.5a1.94 1.94 0 11-3.88 0 1.94 1.94 0 013.88 0zM3.4 8.9h3.2V21H3.4zM9.3 8.9h3.06v1.65h.05c.43-.8 1.47-1.65 3.03-1.65 3.24 0 3.84 2.1 3.84 4.84V21h-3.2v-5.36c0-1.28-.03-2.93-1.8-2.93-1.8 0-2.08 1.4-2.08 2.84V21H9.3z"/></svg></a>
+          <a href="https://twitter.com/EazybotOfc" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24"><path d="M17.5 3h3.2l-7 8 8.2 10h-6.4l-5-6.1L4.7 21H1.5l7.5-8.6L1.2 3h6.6l4.5 5.6zm-1.1 16h1.8L7.7 4.8H5.8z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5>Product</h5>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/strategies/">Strategies</a></li>
+          <li><a href="/pricing/">Pricing</a></li>
+          <li><a href="/rewards/">Rewards program</a></li>
+          <li><a href="https://my.eazybot.com/215088" target="_blank" rel="noopener">Create account</a></li>
+          <li><a href="https://my.eazybot.com/">Log in</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="/about/">About us</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/help/">Help centre</a></li>
+          <li><a href="/privacy/">Privacy policy</a></li>
+          <li><a href="/terms/">Terms of use</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Get in touch</h5>
+        <ul>
+          <li><a href="mailto:support@eazybot.com">support@eazybot.com</a></li>
+          <li><a href="https://t.me/eazybotupdates" target="_blank" rel="noopener">Official Telegram ↗</a></li>
+        </ul>
+        <p class="foot__mission" style="margin-top:16px;font-size:.85rem">Dubai Silicon Oasis, Techno Hub 1<br>Office 173, Dubai, UAE</p>
+      </div>
+    </div>
+
+    <div class="risk">
+      <b>Risk disclosure</b>
+      Trading cryptocurrency involves substantial risk, including the possible loss of your entire investment. Automated trading tools execute a strategy — they do not remove market risk or guarantee a profit. Cover-based strategies increase the capital committed to a position as price falls, and a sustained downtrend can hold a position in loss indefinitely. Past performance of any strategy, live or backtested, is not indicative of future results. Nothing on this site is financial, investment or tax advice. Trade only with capital you can afford to lose.
+    </div>
+
+    <div class="foot__bottom">
+      <span>© <span id="yr">2026</span> EazyBot. All rights reserved.</span>
+      <span><a href="/privacy/">Privacy policy</a> · <a href="/terms/">Terms of use</a></span>
+    </div>
+  </div>
+</footer>
+
+
+<script src="/js/app.js" defer></script>
+</body>
+</html>

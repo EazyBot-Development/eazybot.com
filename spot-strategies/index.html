@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moving Average and Sliding Blockchain — EazyBot spot strategies</title>
+<meta name="description" content="Two spot strategies built on the same foundation. Both fill a tank of held-back profit; one closes the whole session, the other retires your worst order.">
+<link rel="canonical" href="https://eazybot.com/spot-strategies/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EazyBot">
+<meta property="og:title" content="Moving Average and Sliding Blockchain — EazyBot spot strategies">
+<meta property="og:description" content="Two spot strategies built on the same foundation. Both fill a tank of held-back profit; one closes the whole session, the other retires your worst order.">
+<meta property="og:url" content="https://eazybot.com/spot-strategies/">
+<meta property="og:image" content="https://eazybot.com/img/mark.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Moving Average and Sliding Blockchain — EazyBot spot strategies">
+<meta name="twitter:description" content="Two spot strategies built on the same foundation. Both fill a tank of held-back profit; one closes the whole session, the other retires your worst order.">
+<meta name="twitter:image" content="https://eazybot.com/img/mark.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://eazybot.com/#organization",
+      "name": "EazyBot",
+      "legalName": "Eazy Bot Computer Systems Software Trading L.L.C",
+      "url": "https://eazybot.com/",
+      "logo": "https://eazybot.com/img/mark.png",
+      "email": "support@eazybot.com",
+      "foundingDate": "2021",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Dubai Silicon Oasis, Techno Hub 1 Building, Office 173",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "sameAs": [
+        "https://www.facebook.com/EazyBotOfc",
+        "https://twitter.com/EazybotOfc",
+        "https://www.instagram.com/eazybotofc/",
+        "https://www.youtube.com/@EazyBotOfc",
+        "https://www.linkedin.com/company/eazybotglobal/",
+        "https://t.me/eazybotupdates"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://eazybot.com/#website",
+      "url": "https://eazybot.com/",
+      "name": "EazyBot",
+      "publisher": { "@id": "https://eazybot.com/#organization" }
+    }
+  ]
+}
+</script>
+
+<link rel="icon" href="/img/mark.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a class="brand" href="/" aria-label="EazyBot home">
+      <span class="brand__mark"><img src="/img/mark.png" alt=""></span>
+      <img class="brand__wm" src="/img/wordmark-navy.png" alt="EazyBot">
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/about/">About</a>
+      <span class="nav__item">
+        <a href="/strategies/">Strategies</a>
+        <div class="nav__menu">
+          <div class="nav__menu__in">
+            <h6>Spot &middot; live now</h6>
+            <a href="/spot-strategies/">Moving Average Strategy<small>Improves your average price as the market falls</small></a>
+            <a href="/spot-strategies/">Sliding Blockchain Strategy<small>Sets profit aside to close out your worst order</small></a>
+            <h6>Futures &middot; coming soon</h6>
+            <a href="/futures-hedge/">Futures Hedge<small>Long and short held at the same time</small></a>
+            <a href="/supertrend-hedge/">SuperTrend Hedge<small>The trend decides which side may open</small></a>
+            <a href="/single-side-supertrend/">Single Side SuperTrend<small>Waits for a sharp move, trades the correction</small></a>
+            <a href="/pure-supertrend/">Pure SuperTrend<small>One order per trend flip, no averaging</small></a>
+            <a class="nav__menu__all" href="/strategies/">Compare all strategies &rarr;</a>
+          </div>
+        </div>
+      </span>
+      <a href="/pricing/">Pricing</a>
+      <a href="/contact/">Contact</a>
+      <a href="/help/">Help</a>
+    </nav>
+    <span class="nav__spacer"></span>
+    <div class="nav__cta">
+      <a class="nav__login" href="https://my.eazybot.com/">Log in</a>
+      <a class="btn btn--primary btn--sm" href="https://my.eazybot.com/215088" target="_blank" rel="noopener">Create account</a>
+      <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span></button>
+    </div>
+  </div>
+  <div class="drawer" id="drawer">
+    <a href="/">Home</a>
+    <a href="/about/">About</a>
+    <a href="/strategies/">Strategies</a>
+    <div class="drawer__sub">
+      <a href="/spot-strategies/">Moving Average Strategy</a>
+      <a href="/spot-strategies/">Sliding Blockchain Strategy</a>
+      <a href="/futures-hedge/">Futures Hedge</a>
+      <a href="/supertrend-hedge/">SuperTrend Hedge</a>
+      <a href="/single-side-supertrend/">Single Side SuperTrend</a>
+      <a href="/pure-supertrend/">Pure SuperTrend</a>
+    </div>
+    <a href="/pricing/">Pricing</a>
+    <a href="/contact/">Contact</a>
+    <a href="/help/">Help</a>
+    <a href="https://my.eazybot.com/">Log in</a>
+    <a class="btn btn--primary btn--block" href="https://my.eazybot.com/215088" target="_blank" rel="noopener">Create account</a>
+  </div>
+</header>
+
+
+<main id="main">
+<section class="pagehead">
+    <div class="wrap">
+      <div class="eyebrow">Spot strategies &middot; live now</div>
+      <div class="pagehead__grid">
+        <div><h1>Moving Average and<br>Sliding Blockchain.</h1></div>
+        <div class="pagehead__body">
+          <p class="lede">Two strategies built on the same foundation. Both open a position, follow it down with a cover ladder, and book profit on every order that reaches its target.</p>
+          <p class="lede">What separates them is what happens to the profit they set aside &mdash; and that single difference changes how a difficult position gets rescued.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="https://my.eazybot.com/215088" target="_blank" rel="noopener">Create account</a>
+            <a class="btn btn--ghost" href="/strategies/">All strategies</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHARED SETUP -->
+  <section class="band band--white">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">Setting one up</div>
+        <h2>The configuration is identical for both.</h2>
+        <p class="lede">You choose the same things either way. Pick the strategy last, once you know how you want the position handled if the market keeps falling.</p>
+      </div>
+
+      <div class="grid g-3">
+        <div class="card reveal">
+          <div class="card__ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M8 5v14"/></svg></div>
+          <h3>The basics</h3>
+          <p class="benefit">Exchange, coin, and the capital you want the bot to work with.</p>
+          <p class="techline"><strong>You set</strong>Exchange and quote currency, the trading pair, total capital assigned, and the initial order as a percentage of that capital.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card__ico" data-tone="teal"><svg viewBox="0 0 24 24"><path d="M4 17l6-6 4 3 6-8"/><path d="M20 6v5h-5"/></svg></div>
+          <h3>Taking profit</h3>
+          <p class="benefit">When each order sells at the preset percentages.</p>
+          <p class="techline"><strong>You set</strong>Take-profit percentage, and a profit retracement that lets a rising move run before the order closes.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card__ico"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 11h16M4 16h10"/><circle cx="18" cy="16" r="2.4"/></svg></div>
+          <h3>The cover ladder</h3>
+          <p class="benefit">Every follow-up order, configured individually.</p>
+          <p class="techline"><strong>You set</strong>Gap percentage, pullback, order type, and how much of that order&rsquo;s profit goes into the tank.</p>
+        </div>
+      </div>
+
+      <div class="stg-spec reveal" style="margin-top:30px">
+        <div class="stg-spec__row">
+          <div class="stg-spec__k">Gap %</div>
+          <div class="stg-spec__v">How far below the previous order this cover sits. Wider gaps mean fewer orders across a bigger range; tighter gaps mean more orders and a faster-moving average.</div>
+        </div>
+        <div class="stg-spec__row">
+          <div class="stg-spec__k">Pullback</div>
+          <div class="stg-spec__v">A small recovery required before the cover actually fills, so it doesn&rsquo;t buy into a candle that is still dropping.</div>
+        </div>
+        <div class="stg-spec__row">
+          <div class="stg-spec__k">Type</div>
+          <div class="stg-spec__v"><b>Average</b> recalculates the order into the position&rsquo;s overall average. <b>Independent</b> keeps it as its own order with its own target, so it can close on its own without waiting for the rest.</div>
+        </div>
+        <div class="stg-spec__row">
+          <div class="stg-spec__k">Keep profit &mdash; the tank</div>
+          <div class="stg-spec__v">The percentage of this order&rsquo;s profit that is set aside rather than taken out. This is the amount that builds the tank, and it is the mechanism both strategies are built around.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE TANK -->
+  <section class="band band--dark">
+    <div class="wrap stg-hero">
+      <div class="reveal">
+        <div class="eyebrow">The shared mechanism</div>
+        <h2>Every sale feeds a tank.</h2>
+        <p class="lede" style="margin-top:18px">When an order reaches its target and sells, it does not hand you all of the profit. A percentage you set is held back in a tank &mdash; a pot of realised profit the bot keeps in reserve.</p>
+        <p class="lede" style="margin-top:16px">The tank exists to solve the hardest problem in averaging down: a position whose average price has drifted far above the market. Rather than waiting and hoping for a recovery large enough to rescue it, the bot spends accumulated profit to close the gap itself.</p>
+        <p class="lede" style="margin-top:16px"><b style="color:#fff">Both strategies fill the tank the same way. They spend it differently.</b></p>
+      </div>
+      <div class="reveal">
+        <div class="segwrap">
+          <div class="seg" role="tablist" aria-label="Strategy">
+            <button role="tab" id="tkMas" aria-selected="true" data-mode="mas">Moving Average</button>
+            <button role="tab" id="tkSbs" aria-selected="false" data-mode="sbs">Sliding Blockchain</button>
+          </div>
+          <span class="segnote" id="tkNote">Tank closes the whole session</span>
+        </div>
+
+        <div class="tank-wrap" id="tkChart" role="img" aria-label="Illustration of the tank filling, then being spent.">
+          <div class="tank-top">
+            <span id="tkPair">Open orders &middot; market 8.00</span>
+            <span class="tank-mode" id="tkMode">MAS</span>
+          </div>
+          <div class="tank-body" id="tkBody"></div>
+          <div class="tank-meter" id="tkMeter">
+            <div class="tank-meter__top">
+              <span class="tank-meter__lbl" id="tkLbl">Tank</span>
+              <span class="tank-meter__v" id="tkVal">$0.00 / $22.00</span>
+            </div>
+            <div class="tank-meter__bar"><div class="tank-meter__fill" id="tkFill"></div></div>
+          </div>
+          <div class="tank-foot">
+            <div><div class="k">Avg price</div><div class="v" id="tkAvg">10.00</div></div>
+            <div><div class="k">Open orders</div><div class="v" id="tkOpen">4</div></div>
+            <div><div class="k">Status</div><div class="v" data-tone="teal" id="tkStatus">Filling</div></div>
+          </div>
+        </div>
+        <p class="st-cap">Illustration of the tank logic. Not live market data, and not a performance claim.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE DIFFERENCE -->
+  <section class="band band--paper">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">The difference</div>
+        <h2>One closes the session. The other closes the worst order.</h2>
+        <p class="lede">Same position, same tank, two different ways of spending it. The worked examples below use identical numbers so you can see what actually changes.</p>
+      </div>
+
+      <div class="cmp2">
+        <div class="stg-eg reveal">
+          <h4>Moving Average &mdash; the tank closes the whole session</h4>
+          <p style="font-size:.92rem;color:var(--muted);margin-bottom:14px">The tank is saved until it can end the entire session in net profit, in one move.</p>
+          <ol>
+            <li>Your average holding price across the session is <b>$10.00</b>, and the market is around <b>$8.00</b>.</li>
+            <li>To close the session at <b>2% net profit</b> you would need to sell at <b>$10.20</b> &mdash; which is <b>$2.20</b> above where the market actually is.</li>
+            <li>You are holding <b>10 units</b>, so bridging that gap needs <b>10 &times; $2.20 = $22.00</b>.</li>
+            <li>While the bot runs, every order that sells at its target contributes part of its profit &mdash; say <b>10%</b> &mdash; into the tank.</li>
+            <li>The moment the tank reaches <b>$22.00</b>, the bot closes the whole session in net profit and starts again from scratch.</li>
+          </ol>
+        </div>
+
+        <div class="stg-eg stg-eg--short reveal">
+          <h4>Sliding Blockchain &mdash; the tank closes the oldest order</h4>
+          <p style="font-size:.92rem;color:var(--muted);margin-bottom:14px">The tank is spent as soon as it can retire the single worst order, again and again.</p>
+          <ol>
+            <li>Same position. The average is <b>$10.00</b>, but the <b>oldest order sits at $14.00</b> &mdash; that is what is dragging the average up.</li>
+            <li>To retire that order at <b>2%</b> you would need <b>$14.28</b>, against a market at <b>$8.00</b> &mdash; a gap of <b>$6.28</b>.</li>
+            <li>That order holds <b>3 units</b>, so it needs <b>3 &times; $6.28 = $18.84</b>.</li>
+            <li>Once the tank reaches <b>$18.84</b>, the bot marks that oldest order as closed and removes it from the position.</li>
+            <li>The worst order is gone, so the remaining average drops sharply &mdash; and the session carries on from a much stronger footing.</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="card reveal" style="margin-top:22px">
+        <h4 style="margin-bottom:8px">Which suits you</h4>
+        <p class="benefit">Moving Average aims for clean, complete sessions &mdash; it ends the whole thing and resets. Sliding Blockchain keeps the session running but continually removes its worst part, which pulls the average down far more aggressively when a position has drifted a long way from the market.</p>
+        <p class="techline"><strong>Worth knowing</strong>Sliding Blockchain usually needs less in the tank for its first action, because retiring one order costs less than rescuing the entire session. The trade-off is that a session may stay open longer.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band--white band--tight"><div class="wrap"><div class="cta reveal">
+    <h2>Both are live today.</h2>
+    <p class="lede">Run either on a coin you already hold and watch a full session complete before you scale up. Every package includes both.</p>
+    <div class="cta__row">
+      <a class="btn btn--primary" href="https://my.eazybot.com/215088" target="_blank" rel="noopener">Create account</a>
+      <a class="btn btn--ghost" href="/pricing/">See packages</a>
+    </div>
+  </div></div></section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <a class="brand brand--lg" href="/" aria-label="EazyBot home">
+          <span class="brand__mark"><img src="/img/mark.png" alt=""></span>
+          <img class="brand__wm" src="/img/wordmark-white.png" alt="EazyBot">
+        </a>
+        <p class="tagline"><span>Crypto.</span><span>Made.</span><span>Eazy.</span></p>
+        <p class="foot__mission">Making the move into crypto easier &mdash; by giving everyone the same automation the professionals already had.</p>
+        <div class="social">
+          <a href="https://www.facebook.com/EazyBotOfc" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3h-3.1V8c0-.9.2-1.5 1.5-1.5H16.7V3.9C16.4 3.9 15.4 3.8 14.3 3.8c-2.4 0-4 1.5-4 4.2V10H7.6v3h2.7v8z"/></svg></a>
+          <a href="https://www.youtube.com/@EazyBotOfc" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M21.6 7.2s-.2-1.4-.8-2c-.7-.8-1.5-.8-1.9-.8C16.1 4.2 12 4.2 12 4.2s-4.1 0-6.9.2c-.4 0-1.2 0-1.9.8-.6.6-.8 2-.8 2S2.2 8.8 2.2 10.5v1.6c0 1.6.2 3.3.2 3.3s.2 1.4.8 2c.7.8 1.7.7 2.1.8 1.6.1 6.7.2 6.7.2s4.1 0 6.9-.2c.4-.1 1.2-.1 1.9-.8.6-.6.8-2 .8-2s.2-1.6.2-3.3v-1.6c0-1.7-.2-3.3-.2-3.3zM10.1 14V8.9l5.3 2.6z"/></svg></a>
+          <a href="https://www.instagram.com/eazybotofc/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 4.3c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.3 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.6-1.3 3.8-3.9 3.9-1 0-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.3-3.9-3.9 0-1-.1-1.3-.1-3.8s0-2.8.1-3.8c.1-2.6 1.3-3.8 3.9-3.9 1-.1 1.3-.1 3.8-.1zM12 2.6c-2.6 0-2.9 0-3.9.1-3.5.1-5.4 2-5.5 5.5-.1 1-.1 1.3-.1 3.9s0 2.9.1 3.9c.1 3.5 2 5.4 5.5 5.5 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c3.5-.1 5.4-2 5.5-5.5.1-1 .1-1.3.1-3.9s0-2.9-.1-3.9c-.1-3.5-2-5.4-5.5-5.5-1-.1-1.3-.1-3.9-.1zm0 4.6a4.9 4.9 0 100 9.8 4.9 4.9 0 000-9.8zm0 8a3.1 3.1 0 110-6.2 3.1 3.1 0 010 6.2zm5-8.2a1.1 1.1 0 11-2.3 0 1.1 1.1 0 012.3 0z"/></svg></a>
+          <a href="https://t.me/eazybotupdates" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24"><path d="M21.9 4.9l-3 14.2c-.2 1-.8 1.3-1.7.8l-4.6-3.4-2.2 2.1c-.2.3-.5.5-1 .5l.3-4.6L18.1 7c.4-.3-.1-.5-.6-.2L7.2 13.2 2.7 11.8c-1-.3-1-1 .2-1.4l17.6-6.8c.8-.3 1.5.2 1.4 1.3z"/></svg></a>
+          <a href="https://www.linkedin.com/company/eazybotglobal/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M6.94 5.5a1.94 1.94 0 11-3.88 0 1.94 1.94 0 013.88 0zM3.4 8.9h3.2V21H3.4zM9.3 8.9h3.06v1.65h.05c.43-.8 1.47-1.65 3.03-1.65 3.24 0 3.84 2.1 3.84 4.84V21h-3.2v-5.36c0-1.28-.03-2.93-1.8-2.93-1.8 0-2.08 1.4-2.08 2.84V21H9.3z"/></svg></a>
+          <a href="https://twitter.com/EazybotOfc" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24"><path d="M17.5 3h3.2l-7 8 8.2 10h-6.4l-5-6.1L4.7 21H1.5l7.5-8.6L1.2 3h6.6l4.5 5.6zm-1.1 16h1.8L7.7 4.8H5.8z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5>Product</h5>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/strategies/">Strategies</a></li>
+          <li><a href="/pricing/">Pricing</a></li>
+          <li><a href="/rewards/">Rewards program</a></li>
+          <li><a href="https://my.eazybot.com/215088" target="_blank" rel="noopener">Create account</a></li>
+          <li><a href="https://my.eazybot.com/">Log in</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="/about/">About us</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/help/">Help centre</a></li>
+          <li><a href="/privacy/">Privacy policy</a></li>
+          <li><a href="/terms/">Terms of use</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Get in touch</h5>
+        <ul>
+          <li><a href="mailto:support@eazybot.com">support@eazybot.com</a></li>
+          <li><a href="https://t.me/eazybotupdates" target="_blank" rel="noopener">Official Telegram ↗</a></li>
+        </ul>
+        <p class="foot__mission" style="margin-top:16px;font-size:.85rem">Dubai Silicon Oasis, Techno Hub 1<br>Office 173, Dubai, UAE</p>
+      </div>
+    </div>
+
+    <div class="risk">
+      <b>Risk disclosure</b>
+      Trading cryptocurrency involves substantial risk, including the possible loss of your entire investment. Automated trading tools execute a strategy — they do not remove market risk or guarantee a profit. Cover-based strategies increase the capital committed to a position as price falls, and a sustained downtrend can hold a position in loss indefinitely. Past performance of any strategy, live or backtested, is not indicative of future results. Nothing on this site is financial, investment or tax advice. Trade only with capital you can afford to lose.
+    </div>
+
+    <div class="foot__bottom">
+      <span>© <span id="yr">2026</span> EazyBot. All rights reserved.</span>
+      <span><a href="/privacy/">Privacy policy</a> · <a href="/terms/">Terms of use</a></span>
+    </div>
+  </div>
+</footer>
+
+
+<script src="/js/app.js" defer></script>
+</body>
+</html>
