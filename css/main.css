@@ -140,7 +140,10 @@ p{margin:0}
   transition:color .16s ease,background .16s ease
 }
 .nav__links a:hover{color:var(--ink);background:rgba(12,16,48,.05)}
-.nav__links a[aria-current="page"]{color:var(--ink);font-weight:600;background:rgba(61,109,255,.1)}
+/* aria-current="page" = this link IS the current page.
+   aria-current="true" = the current page sits inside this section (e.g. a
+   strategy sub-page under Strategies). Both get the same active treatment. */
+.nav__links a[aria-current]{color:var(--ink);font-weight:600;background:rgba(61,109,255,.1)}
 .nav__spacer{flex:1}
 .nav__cta{display:flex;align-items:center;gap:10px}
 .nav__login{font-size:.93rem;font-weight:600;padding:9px 6px}
@@ -1054,6 +1057,7 @@ p{margin:0}
 .exlogo[data-x="binance"]{background:rgba(240,185,11,.16);color:#B07D06}
 .exlogo[data-x="binanceus"]{background:rgba(240,185,11,.16);color:#B07D06}
 .exlogo[data-x="bybit"]{background:#F1F1F5;color:#17181E}
+.exlogo[data-x="bitget"]{background:rgba(0,196,196,.14);color:#00969B}
 .exlogo[data-x="okx"]{background:#F1F1F5;color:#0E0E0E}
 .exlogo[data-x="kucoin"]{background:rgba(1,188,141,.15);color:#018F6C}
 .exlogo[data-x="kraken"]{background:rgba(113,50,245,.13);color:#6528E0}
